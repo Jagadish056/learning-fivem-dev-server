@@ -1,0 +1,19 @@
+.profile-photo {
+    width: 100px;
+    position: absolute;
+    bottom: 30px;
+    right:30px;
+}
+
+#location {
+    width: 450px;
+    padding: 10px;
+    font-size: 18px;
+    font-family: sans-serif;
+    color: white;
+    background: rgba(0, 0, 0, 0.5);
+}
+
+.destinations {
+    margin-top: 20px;
+}
